@@ -20,7 +20,7 @@ Welcome to the Het-Kunst-Appie-ULT wiki!
 
 ## Snelheid detail
 
-![image](https://user-images.githubusercontent.com/30145681/161752559-4b4d031f-89f7-4490-9575-f85f9f692401.png)
+![image](https://user-images.githubusercontent.com/30145681/161754026-3a83f2d6-3a52-4d8c-969e-feb917388870.png)
 
 De performace bij de detail pagina is alleen wat minder, dit komt omdat ik een hele grote afbelding inlaad. Dit doe ik omdat je in kan zoomen op de foto om het kunstwerk in meer detail te bekijken.
 
