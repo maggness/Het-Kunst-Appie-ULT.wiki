@@ -1,5 +1,7 @@
 Welcome to the Het-Kunst-Appie-ULT wiki!
 
+## WAFS Snelheid
+
 (WAFS) Snelheid van de het kunst appie op mobiel: 
 
 ![image](https://user-images.githubusercontent.com/30145681/161752912-dc3fa21d-e44a-4fdf-9dbf-e94b4bdd0f7f.png)
@@ -8,6 +10,7 @@ Welcome to the Het-Kunst-Appie-ULT wiki!
 
 ![image](https://user-images.githubusercontent.com/30145681/161753076-278046a9-297c-48c1-b48b-8bb84db3bd2a.png)
 
+## PWA Snelheid
 
 (PWA) Snelheid van de het kunst appie ULT op mobiel: 
 
@@ -15,6 +18,10 @@ Welcome to the Het-Kunst-Appie-ULT wiki!
 
 (PWA) Snelheid van de het kunst appie ULT op desktop:
 
+## Snelheid detail
+
 ![image](https://user-images.githubusercontent.com/30145681/161752559-4b4d031f-89f7-4490-9575-f85f9f692401.png)
+
+De performace bij de detail pagina is alleen wat minder, dit komt omdat ik een hele grote afbelding inlaad. Dit doe ik omdat je in kan zoomen op de foto om het kunstwerk in meer detail te bekijken.
 
 
