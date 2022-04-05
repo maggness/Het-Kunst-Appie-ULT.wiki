@@ -18,6 +18,9 @@ Welcome to the Het-Kunst-Appie-ULT wiki!
 
 (PWA) Snelheid van de het kunst appie ULT op desktop:
 
+![image](https://user-images.githubusercontent.com/30145681/161754275-bec15155-12ae-483e-ba4b-30d639cc3f3b.png)
+
+
 ## Snelheid detail
 
 ![image](https://user-images.githubusercontent.com/30145681/161754026-3a83f2d6-3a52-4d8c-969e-feb917388870.png)
